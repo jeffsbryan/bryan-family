@@ -874,15 +874,39 @@
       "name": "Kenneth Allan Kirchhofer",
       "givenName": "Kenneth Allan",
       "surname": "Kirchhofer",
-      "sex": "U",
-      "events": [],
+      "sex": "M",
+      "events": [
+        {
+          "type": "BIRT",
+          "label": "Born",
+          "date": "19 DEC 1944",
+          "year": 1944,
+          "month": 12,
+          "day": 19,
+          "place": "Philadelphia PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Tuscany - Canterbury"
+        },
+        {
+          "type": "DEAT",
+          "label": "Died",
+          "date": "5 JAN 2020",
+          "year": 2020,
+          "month": 1,
+          "day": 5,
+          "place": "Baltimore, MD"
+        }
+      ],
       "childOfFamilies": [
         "F7"
       ],
       "spouseOfFamilies": [
         "F9"
       ],
-      "living": true
+      "living": false
     },
     {
       "id": "I16",
@@ -4559,8 +4583,58 @@
       "name": "Valerie Jean Long",
       "givenName": "Valerie Jean",
       "surname": "Long",
-      "sex": "U",
-      "events": [],
+      "sex": "F",
+      "events": [
+        {
+          "type": "BIRT",
+          "label": "Born",
+          "date": "9 AUG 1949",
+          "year": 1949,
+          "month": 8,
+          "day": 9,
+          "place": "Hershey PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1920",
+          "year": 1920,
+          "place": "Philadelphia, Philadelphia, Pennsylvania, United States"
+        },
+        {
+          "type": "DEAT",
+          "label": "Died",
+          "date": "2 OCT 2025",
+          "year": 2025,
+          "month": 10,
+          "day": 2,
+          "place": "Lititz, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1950",
+          "year": 1950,
+          "place": "Dauphin, Pennsylvania, USA",
+          "value": "StreetAddress: West Caracus; Aug Age: Aug; ApartmentNumber: 68 B; EnumerationDistrict: 22-6B; LiveOnFarm: No; ThreeOrMoreAcres: No; Daughter RelationToHead: Daughter; Never Married MaritalStatus: Single"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1972",
+          "year": 1972,
+          "place": "English Village",
+          "value": "Employer: Milton S. Hershey Medical Center; Staff Nurse Occupation: Staff Nurse"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1950",
+          "year": 1950,
+          "place": "Dauphin, Pennsylvania, USA",
+          "value": "StreetAddress: West Caracus; Aug Age: Aug; ApartmentNumber: 68 B; EnumerationDistrict: 22-6B; LiveOnFarm: No; ThreeOrMoreAcres: No; Daughter RelationToHead: Daughter; Never Married MaritalStatus: Single"
+        }
+      ],
       "childOfFamilies": [
         "F39",
         "F5172"
@@ -4568,7 +4642,7 @@
       "spouseOfFamilies": [
         "F38"
       ],
-      "living": true
+      "living": false
     },
     {
       "id": "I80",
