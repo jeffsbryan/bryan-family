@@ -5073,15 +5073,194 @@
       "name": "Cedric Robert Long",
       "givenName": "Cedric Robert",
       "surname": "Long",
-      "sex": "U",
-      "events": [],
+      "sex": "M",
+      "events": [
+        {
+          "type": "BIRT",
+          "label": "Born",
+          "date": "2 MAR 1953",
+          "year": 1953,
+          "month": 3,
+          "day": 2,
+          "place": "Hershey PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "1231 Lafayette St."
+        },
+        {
+          "type": "BURI",
+          "label": "Buried",
+          "place": "Hershey, Dauphin County, Pennsylvania, United States of America"
+        },
+        {
+          "type": "DEAT",
+          "label": "Died",
+          "date": "19 DEC 2008",
+          "year": 2008,
+          "month": 12,
+          "day": 19,
+          "place": "Hershey, Dauphin, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1978",
+          "year": 1978,
+          "place": "Harrisburg",
+          "value": "Employer: Lebanon Steel Foundry; Employer: Reese Candy Co.; Production Coordinator Occupation: Production Coordinator"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1967",
+          "year": 1967,
+          "place": "Pennsylvania"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "21 MAY 1979",
+          "year": 1979,
+          "month": 5,
+          "day": 21,
+          "place": "Lancaster, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1982",
+          "year": 1982,
+          "place": "Hershey, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1986",
+          "year": 1986,
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1993",
+          "year": 1993,
+          "place": "Hershey, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "2000",
+          "year": 2000,
+          "place": "North Brunswick, New Jersey, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "2004",
+          "year": 2004,
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hummelstown, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hershey"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hummelstown Rd 1"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1967",
+          "year": 1967,
+          "place": "Pennsylvania"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "21 MAY 1979",
+          "year": 1979,
+          "month": 5,
+          "day": 21,
+          "place": "Lancaster, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1982",
+          "year": 1982,
+          "place": "Hershey, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1986",
+          "year": 1986,
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "1993",
+          "year": 1993,
+          "place": "Hershey, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "2000",
+          "year": 2000,
+          "place": "North Brunswick, New Jersey, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "date": "2004",
+          "year": 2004,
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hershey, Pennsylvania, USA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hummelstown, PA"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hershey"
+        },
+        {
+          "type": "RESI",
+          "label": "Resided",
+          "place": "Hummelstown Rd 1"
+        }
+      ],
       "childOfFamilies": [
         "F39"
       ],
       "spouseOfFamilies": [
         "F40"
       ],
-      "living": true
+      "living": false
     },
     {
       "id": "I82",
